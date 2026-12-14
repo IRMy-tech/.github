@@ -8,6 +8,11 @@ Runs on your infrastructure. Free for internal use, no per-seat fees.
 [Try it (Docker Compose)](https://github.com/IRMy-tech/compose) ·
 [Helm chart](https://github.com/IRMy-tech/helm)
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/alerts.png">
+  <img src="./assets/dark/alerts.png" alt="IRMy alerts list with an open P1 alert">
+</picture>
+
 #### Why IRMy
 
 Built for SRE, DevOps and platform teams leaving **Opsgenie** or **Grafana OnCall OSS**
@@ -32,6 +37,29 @@ docker compose up -d
 ```
 
 For production, use the [Helm chart](https://github.com/IRMy-tech/helm).
+
+<table>
+<tr>
+<td width="50%"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/oncall.png">
+  <img src="./assets/dark/oncall.png" alt="On-call schedule with rotations and an override">
+</picture><br><b>On-call</b> — rotations, overrides, effective schedule</td>
+<td width="50%"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/pipeline.png">
+  <img src="./assets/dark/pipeline.png" alt="Alert pipeline routing by label">
+</picture><br><b>Pipelines</b> — map any webhook, route by its fields</td>
+</tr>
+<tr>
+<td width="50%"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/incident.png">
+  <img src="./assets/dark/incident.png" alt="Incident with roles, action items and timeline">
+</picture><br><b>Incidents</b> — roles, action items, timeline</td>
+<td width="50%"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/analytics.png">
+  <img src="./assets/dark/analytics.png" alt="Incident analytics dashboard">
+</picture><br><b>Analytics</b> — volume, MTTR, MTTA, post-mortems</td>
+</tr>
+</table>
 
 #### Repositories
 
